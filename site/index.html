@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Filip Mamiński — Computer Science student at Lodz University of Technology (IFE). Embedded systems, C/C++, software architecture, and Linux infrastructure." />
+  <title>Filip Mamiński</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Floating Top Bar -->
+  <div class="nav-wrap">
+    <header class="top-nav">
+      <a class="brand" href="#top" aria-label="Filip Mamiński">
+        <svg viewBox="0 0 18 19" aria-hidden="true">
+          <path d="M0 0 H18 V4.5 H4.8 V7.5 H14 V12 H4.8 V19 H0 Z" fill="currentColor" />
+          <polygon points="11.5,12 18,12 18,19" fill="currentColor" />
+        </svg>
+        <span>Filip Mamiński</span>
+      </a>
+
+      <div class="nav-controls">
+        <a class="btn-box nav-cta" href="#contact">Get in Touch</a>
+        <div class="utility-group" role="group" aria-label="Quick links and menu">
+          <a class="utility-btn" href="https://github.com/filippo0076" target="_blank" rel="noopener noreferrer" title="GitHub (@filippo0076)" aria-label="Open GitHub profile">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <path d="M3.5 10.5 L10.5 3.5 M5 3.5 H10.5 V9" />
+            </svg>
+          </a>
+          <button type="button" id="menu-toggle" class="utility-btn" aria-expanded="false" aria-controls="nav-drawer" title="Toggle index" aria-label="Toggle navigation index">
+            <svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+              <path d="M1.5 4 H13.5 M1.5 7.5 H13.5 M1.5 11 H13.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="nav-drawer" class="nav-drawer" aria-label="Section index" hidden>
+      <div class="drawer-links">
+        <a href="#focus">/0.0 Engineering Focus</a>
+        <a href="#work">/1.0 Planned Work</a>
+        <a href="#contact">/2.0 About &amp; Contact</a>
+      </div>
+      <span class="drawer-meta">Lodz University of Technology · IFE (B.Sc. CS)</span>
+    </nav>
+  </div>
+
+  <main id="top" class="page">
+
+    <!-- Section 0: Engineering Focus -->
+    <section id="focus" aria-labelledby="heading-focus">
+      <h1 id="heading-focus" class="section-heading">Engineering Focus</h1>
+      <p class="section-sub">
+        Computer Science undergraduate at Lodz University of Technology (IFE), focused on embedded firmware, software architecture, and reliable systems.
+      </p>
+
+      <div class="focus-list">
+
+        <!-- /0.1 Embedded -->
+        <article class="focus-row">
+          <div class="row-meta">
+            <p class="row-statement">Low-level microcontroller firmware and deterministic serial communication</p>
+            <span class="row-index">/0.1</span>
+          </div>
+          <div class="row-glyph" aria-hidden="true">
+            <svg viewBox="0 0 136 136">
+              <path d="M0 0 H52 L84 32 V52 H44 V92 L0 136 Z" />
+              <rect x="88" y="0" width="48" height="48" rx="4" />
+              <path d="M88 56 L136 104 V136 H88 V92 H48 L88 56 Z" />
+            </svg>
+          </div>
+          <div class="row-main">
+            <button type="button" class="row-trigger" aria-expanded="false" aria-controls="detail-01">
+              <span class="display-word">Embedded</span>
+              <span class="expand-sign" aria-hidden="true">+</span>
+            </button>
+            <div id="detail-01" class="row-details" hidden>
+              <div class="detail-stack">STM32 · C · C++ · UART · SPI · I2C</div>
+              <p class="detail-note">ARM Cortex-M peripheral interfacing, interrupt-driven sensor sampling, and memory-conscious firmware structure.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- /0.2 Architecture -->
+        <article class="focus-row">
+          <div class="row-meta">
+            <p class="row-statement">Modular software design, clean system boundaries, and testable architecture</p>
+            <span class="row-index">/0.2</span>
+          </div>
+          <div class="row-glyph" aria-hidden="true">
+            <svg viewBox="0 0 136 136">
+              <path d="M68 0 A68 68 0 1 0 68 136 V96 A28 28 0 1 1 96 68 H136 A68 68 0 0 0 68 0 Z" />
+              <polygon points="72,68 104,68 136,100 136,136 104,136 72,104" />
+            </svg>
+          </div>
+          <div class="row-main">
+            <button type="button" class="row-trigger" aria-expanded="false" aria-controls="detail-02">
+              <span class="display-word">Architecture</span>
+              <span class="expand-sign" aria-hidden="true">+</span>
+            </button>
+            <div id="detail-02" class="row-details" hidden>
+              <div class="detail-stack">C++ · Python · Java · SQL · PHP</div>
+              <p class="detail-note">Clear separation of data and execution logic, deterministic build scripts, relational modeling, and root-cause debugging.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- /0.3 Telemetry -->
+        <article class="focus-row">
+          <div class="row-meta">
+            <p class="row-statement">Aerospace-oriented data simulation, diagnostics, and fault analysis</p>
+            <span class="row-index">/0.3</span>
+          </div>
+          <div class="row-glyph" aria-hidden="true">
+            <svg viewBox="0 0 136 136">
+              <polygon points="0,104 104,0 136,0 136,32 32,136 0,136" />
+              <rect x="0" y="0" width="48" height="48" rx="4" />
+              <rect x="88" y="88" width="48" height="48" rx="4" />
+            </svg>
+          </div>
+          <div class="row-main">
+            <button type="button" class="row-trigger" aria-expanded="false" aria-controls="detail-03">
+              <span class="display-word">Telemetry</span>
+              <span class="expand-sign" aria-hidden="true">+</span>
+            </button>
+            <div id="detail-03" class="row-details" hidden>
+              <div class="detail-stack">Simulation · Signal Processing · Diagnostics · Testing</div>
+              <p class="detail-note">Reproducible sensor stream generation, framed binary packets, and threshold/statistical anomaly detection.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- /0.4 Systems -->
+        <article class="focus-row">
+          <div class="row-meta">
+            <p class="row-statement">Linux operating environments, containers, networking, and security fundamentals</p>
+            <span class="row-index">/0.4</span>
+          </div>
+          <div class="row-glyph" aria-hidden="true">
+            <svg viewBox="0 0 136 136">
+              <path d="M0 0 H136 V40 H40 V136 H0 Z" />
+              <rect x="60" y="60" width="76" height="32" rx="3" />
+              <rect x="60" y="104" width="44" height="32" rx="3" />
+            </svg>
+          </div>
+          <div class="row-main">
+            <button type="button" class="row-trigger" aria-expanded="false" aria-controls="detail-04">
+              <span class="display-word">Systems</span>
+              <span class="expand-sign" aria-hidden="true">+</span>
+            </button>
+            <div id="detail-04" class="row-details" hidden>
+              <div class="detail-stack">Linux · Docker · Networking · Cybersecurity</div>
+              <p class="detail-note">Containerized service isolation, TCP/IP diagnostics, log inspection, and least-privilege automation.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section 1: Selected Work & Planned Repositories -->
+    <section id="work" class="sub-section" aria-labelledby="heading-work">
+      <h2 id="heading-work" class="sub-title">Work &amp; Planned Repositories</h2>
+
+      <div class="work-table">
+        <div class="work-row">
+          <span class="work-idx">/1.1</span>
+          <a class="work-name" href="https://github.com/filippo0076/filippo0076" target="_blank" rel="noopener noreferrer">filippo0076 ↗</a>
+          <span class="work-desc">Minimalist engineering profile, Python SVG generator, and static GitHub Pages deployment.</span>
+          <span class="work-state is-active">Active</span>
+        </div>
+        <div class="work-row">
+          <span class="work-idx">/1.2</span>
+          <span class="work-name">STM32 Telemetry Node</span>
+          <span class="work-desc">Interrupt-driven sensor sampling, lock-free ring buffer, and CRC-16 DMA UART framing in C/C++.</span>
+          <span class="work-state">Planned</span>
+        </div>
+        <div class="work-row">
+          <span class="work-idx">/1.3</span>
+          <span class="work-name">Flight Data Pipeline</span>
+          <span class="work-desc">Deterministic C++ trajectory &amp; fault simulator paired with Python anomaly analysis.</span>
+          <span class="work-state">Planned</span>
+        </div>
+        <div class="work-row">
+          <span class="work-idx">/1.4</span>
+          <span class="work-name">Linux Service Monitor</span>
+          <span class="work-desc">Lightweight Dockerized socket probes and structured authentication log diagnostics.</span>
+          <span class="work-state">Planned</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Footer & Contact -->
+    <footer id="contact" class="site-footer">
+      <div class="footer-bio">
+        <p class="footer-name">Filip Mamiński</p>
+        <p class="footer-text">
+          B.Sc. Computer Science — International Faculty of Engineering (IFE), Lodz University of Technology. Łódź, Poland.
+        </p>
+      </div>
+      <div class="footer-actions">
+        <a class="btn-box" href="https://github.com/filippo0076" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn-box" href="https://www.linkedin.com/in/filip-mami%C5%84ski-19b010237/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>

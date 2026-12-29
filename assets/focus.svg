@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 848" width="1200" height="848" role="img" aria-labelledby="focus-title">
+  <title id="focus-title">Engineering Focus — /0.1 Embedded, /0.2 Architecture, /0.3 Telemetry, /0.4 Systems</title>
+  <rect width="1200" height="848" fill="#FFFFFF"/>
+  <g transform="translate(0, 0)">
+    <text x="48" y="38" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">Low-level microcontroller</text>
+    <text x="48" y="59" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">firmware and deterministic</text>
+    <text x="48" y="80" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">serial communication</text>
+    <text x="48" y="166" fill="#5A5F66" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">/0.1</text>
+    <g transform="translate(308, 28)">
+      <path d="M0 0 H52 L84 32 V52 H44 V92 L0 136 Z" fill="#F3F4F6"/><rect x="88" y="0" width="48" height="48" rx="4" fill="#F3F4F6"/><path d="M88 56 L136 104 V136 H88 V92 H48 L88 56 Z" fill="#F3F4F6"/>
+    </g>
+    <text x="556" y="118" fill="#111214" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="400" letter-spacing="-2.8">Embedded</text>
+    <text x="560" y="164" fill="#686E76" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" letter-spacing="0.2">STM32  ·  C  ·  C++  ·  UART  ·  SPI  ·  I2C</text>
+    <line x1="48" y1="208" x2="1152" y2="208" stroke="#ECEEF0" stroke-width="1"/>
+  </g>
+  <g transform="translate(0, 208)">
+    <text x="48" y="38" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">Modular software design,</text>
+    <text x="48" y="59" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">clean system boundaries,</text>
+    <text x="48" y="80" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">and testable architecture</text>
+    <text x="48" y="166" fill="#5A5F66" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">/0.2</text>
+    <g transform="translate(308, 28)">
+      <path d="M68 0 A68 68 0 1 0 68 136 V96 A28 28 0 1 1 96 68 H136 A68 68 0 0 0 68 0 Z" fill="#F3F4F6"/><polygon points="72,68 104,68 136,100 136,136 104,136 72,104" fill="#F3F4F6"/>
+    </g>
+    <text x="556" y="118" fill="#111214" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="400" letter-spacing="-2.8">Architecture</text>
+    <text x="560" y="164" fill="#686E76" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" letter-spacing="0.2">C++  ·  Python  ·  Java  ·  SQL  ·  PHP</text>
+    <line x1="48" y1="208" x2="1152" y2="208" stroke="#ECEEF0" stroke-width="1"/>
+  </g>
+  <g transform="translate(0, 416)">
+    <text x="48" y="38" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">Aerospace-oriented data</text>
+    <text x="48" y="59" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">simulation, diagnostics,</text>
+    <text x="48" y="80" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">and fault analysis</text>
+    <text x="48" y="166" fill="#5A5F66" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">/0.3</text>
+    <g transform="translate(308, 28)">
+      <polygon points="0,104 104,0 136,0 136,32 32,136 0,136" fill="#F3F4F6"/><rect x="0" y="0" width="48" height="48" rx="4" fill="#F3F4F6"/><rect x="88" y="88" width="48" height="48" rx="4" fill="#F3F4F6"/>
+    </g>
+    <text x="556" y="118" fill="#111214" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="400" letter-spacing="-2.8">Telemetry</text>
+    <text x="560" y="164" fill="#686E76" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" letter-spacing="0.2">Simulation  ·  Signal Processing  ·  Diagnostics</text>
+    <line x1="48" y1="208" x2="1152" y2="208" stroke="#ECEEF0" stroke-width="1"/>
+  </g>
+  <g transform="translate(0, 624)">
+    <text x="48" y="38" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">Linux operating environments,</text>
+    <text x="48" y="59" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">containers, networking,</text>
+    <text x="48" y="80" fill="#181A1E" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15">and security fundamentals</text>
+    <text x="48" y="166" fill="#5A5F66" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">/0.4</text>
+    <g transform="translate(308, 28)">
+      <path d="M0 0 H136 V40 H40 V136 H0 Z" fill="#F3F4F6"/><rect x="60" y="60" width="76" height="32" rx="3" fill="#F3F4F6"/><rect x="60" y="104" width="44" height="32" rx="3" fill="#F3F4F6"/>
+    </g>
+    <text x="556" y="118" fill="#111214" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="400" letter-spacing="-2.8">Systems</text>
+    <text x="560" y="164" fill="#686E76" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" letter-spacing="0.2">Linux  ·  Docker  ·  Networking  ·  Cybersecurity</text>
+
+  </g>
+</svg>
