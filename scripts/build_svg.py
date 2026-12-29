@@ -213,6 +213,110 @@ def write_or_check(path: Path, content: str, check_only: bool, errors: List[str]
             fh.write(norm)
 
 
+def build_profile_svg() -> str:
+    """Unified seamless white Swiss editorial sheet (header + /0.1-/0.4 focus rows) for GitHub README."""
+    rows: List[Tuple[str, List[str], str, str]] = [
+        (
+            "/0.1",
+            [
+                "Low-level microcontroller",
+                "firmware and deterministic",
+                "serial communication",
+            ],
+            "Embedded",
+            "STM32  ·  C  ·  C++  ·  UART  ·  SPI  ·  I2C",
+        ),
+        (
+            "/0.2",
+            [
+                "Modular software design,",
+                "clean system boundaries,",
+                "and testable architecture",
+            ],
+            "Architecture",
+            "C++  ·  Python  ·  Java  ·  SQL  ·  PHP",
+        ),
+        (
+            "/0.3",
+            [
+                "Aerospace-oriented data",
+                "simulation, diagnostics,",
+                "and fault analysis",
+            ],
+            "Telemetry",
+            "Simulation  ·  Signal Processing  ·  Diagnostics",
+        ),
+        (
+            "/0.4",
+            [
+                "Linux operating environments,",
+                "containers, networking,",
+                "and security fundamentals",
+            ],
+            "Systems",
+            "Linux  ·  Docker  ·  Networking  ·  Cybersecurity",
+        ),
+    ]
+
+    header_offset = 250
+    row_h = 208
+    total_h = header_offset + len(rows) * row_h + 24
+    blocks: List[str] = []
+
+    for idx, (num, summary_lines, big_word, stack_line) in enumerate(rows):
+        y0 = header_offset + idx * row_h
+        lines_svg = "\n".join(
+            f'    <text x="52" y="{42 + li * 21}" fill="#181A1E" font-family="{FONT_SANS}" font-size="15.5" font-weight="400" letter-spacing="-0.15">{esc(line)}</text>'
+            for li, line in enumerate(summary_lines)
+        )
+        blocks.append(f"""  <g transform="translate(0, {y0})">
+    <line x1="52" y1="0" x2="1148" y2="0" stroke="#ECEEF0" stroke-width="1"/>
+{lines_svg}
+    <text x="52" y="170" fill="#5A5F66" font-family="{FONT_SANS}" font-size="12.5" font-weight="400">{esc(num)}</text>
+    <g transform="translate(310, 32)">
+      {tonal_glyph(idx)}
+    </g>
+    <text x="558" y="122" fill="#111214" font-family="{FONT_SANS}" font-size="86" font-weight="400" letter-spacing="-2.8">{esc(big_word)}</text>
+    <text x="562" y="168" fill="#686E76" font-family="{FONT_MONO}" font-size="12" font-weight="400" letter-spacing="0.2">{esc(stack_line)}</text>
+  </g>""")
+
+    joined = "\n".join(blocks)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {total_h}" width="1200" height="{total_h}" role="img" aria-labelledby="prof-title">
+  <title id="prof-title">Filip Mamiński — Engineering Focus (/0.1 Embedded, /0.2 Architecture, /0.3 Telemetry, /0.4 Systems)</title>
+  <defs>
+    <filter id="nav-shadow" x="-2%" y="-10%" width="104%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#111214" flood-opacity="0.045"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="{total_h}" rx="6" fill="#FFFFFF"/>
+
+  <!-- Floating Navigation Bar -->
+  <rect x="40" y="24" width="1120" height="60" rx="8" fill="#FFFFFF" stroke="#ECEEF1" stroke-width="1" filter="url(#nav-shadow)"/>
+
+  <g transform="translate(64, 44)">
+    <path d="M0 0 H18 V4.5 H4.8 V7.5 H14 V12 H4.8 V19 H0 Z" fill="#111214"/>
+    <polygon points="11.5,12 18,12 18,19" fill="#111214"/>
+    <text x="28" y="15" fill="#111214" font-family="{FONT_SANS}" font-size="16.5" font-weight="600" letter-spacing="-0.3">Filip Mamiński</text>
+  </g>
+
+  <rect x="836" y="37" width="212" height="34" fill="#FFFFFF" stroke="#111214" stroke-width="1"/>
+  <text x="942" y="58" text-anchor="middle" fill="#111214" font-family="{FONT_SANS}" font-size="12.5" font-weight="400">Lodz Univ. of Technology · IFE</text>
+
+  <rect x="1062" y="37" width="72" height="34" fill="#FFFFFF" stroke="#111214" stroke-width="1"/>
+  <line x1="1098" y1="37" x2="1098" y2="71" stroke="#111214" stroke-width="1"/>
+  <path d="M1075 58 L1085 48 M1078 48 H1085 V55" fill="none" stroke="#111214" stroke-width="1.2"/>
+  <path d="M1109 49 H1123 M1109 54 H1123 M1109 59 H1123" fill="none" stroke="#111214" stroke-width="1.2"/>
+
+  <!-- Editorial Section Heading -->
+  <text x="52" y="160" fill="#111214" font-family="{FONT_SANS}" font-size="42" font-weight="400" letter-spacing="-1.2">Engineering Focus</text>
+  <text x="54" y="198" fill="#4E525A" font-family="{FONT_SANS}" font-size="16" font-weight="400" letter-spacing="-0.1">Computer Science undergraduate (B.Sc., English-taught) focused on embedded systems, C/C++, and software architecture.</text>
+
+{joined}
+</svg>
+"""
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build or check minimalist SVG assets.")
     parser.add_argument("--check", action="store_true", help="Verify generated SVG files match source.")
@@ -222,10 +326,12 @@ def main() -> int:
     mark = build_mark_svg()
     header = build_header_svg()
     focus = build_focus_svg()
+    profile = build_profile_svg()
 
     write_or_check(ASSETS_DIR / "mark.svg", mark, args.check, errors)
     write_or_check(ASSETS_DIR / "header.svg", header, args.check, errors)
     write_or_check(ASSETS_DIR / "focus.svg", focus, args.check, errors)
+    write_or_check(ASSETS_DIR / "profile.svg", profile, args.check, errors)
 
     if SITE_DIR.exists() or not args.check:
         write_or_check(SITE_DIR / "mark.svg", mark, args.check, errors)

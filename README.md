@@ -1,11 +1,8 @@
-<div align="center">
+<p align="center">
   <a href="https://filippo0076.github.io/filippo0076/">
-    <img src="./assets/header.svg" alt="Filip Mamiński — Engineering Focus" width="100%" />
+    <img src="./assets/profile.svg" alt="Filip Mamiński — Engineering Focus (/0.1 Embedded, /0.2 Architecture, /0.3 Telemetry, /0.4 Systems)" width="100%" />
   </a>
-  <img src="./assets/focus.svg" alt="/0.1 Embedded, /0.2 Architecture, /0.3 Telemetry, /0.4 Systems" width="100%" />
-</div>
-
-<br />
+</p>
 
 ### Selected Work & Planned Engineering
 
