@@ -4,11 +4,11 @@
   </a>
 </p>
 
-### Selected Work & Planned Engineering
+### Selected Repositories
 
-- **`/0.1` STM32 Telemetry & Diagnostics** *(Planned)* — Interrupt-driven sensor acquisition, ring-buffered COBS/CRC-16 framing, and DMA UART transport in C/C++.
-- **`/0.2` Flight Data Simulation Pipeline** *(Planned)* — Deterministic C++ trajectory & fault generator paired with Python anomaly detection.
-- **`/0.3` Linux Service & Log Monitor** *(Planned)* — Containerized service availability probes and structured authentication log diagnostics.
+- **`/0.1`** [**stm32-uart-telemetry**](https://github.com/filippo0076/stm32-uart-telemetry) — Zero-allocation C11 library for UART telemetry framing (COBS, `CRC-16-CCITT`, static SPSC ring buffer) with host unit tests.
+- **`/0.2`** [**flight-telemetry-sim**](https://github.com/filippo0076/flight-telemetry-sim) — Seeded C++17 flight trajectory CSV generator and zero-dependency Python anomaly detector.
+- **`/0.3`** [**linux-service-monitor**](https://github.com/filippo0076/linux-service-monitor) — Lightweight Python 3 CLI and non-root Docker utility for TCP port probing, disk checks, and `auth.log` SSH diagnostics.
 
 ---
 
